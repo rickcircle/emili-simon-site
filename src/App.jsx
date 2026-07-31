@@ -5,6 +5,8 @@ import Header from './components/Header';
 import Hero from './components/Hero';
 import About from './components/About';
 import Writing from './components/Writing';
+import Teaching from './components/Teaching';
+import Illustrations from './components/Illustrations';
 import Quotes from './components/Quotes';
 import Travel from './components/Travel';
 import Contact from './components/Contact';
@@ -34,6 +36,8 @@ function App() {
         <Hero />
         <About />
         <Writing />
+        <Teaching />
+        <Illustrations />
         <Quotes />
         <Travel />
         <Contact />

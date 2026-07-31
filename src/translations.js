@@ -2,6 +2,9 @@ export const translations = {
   en: {
     nav_about: 'About',
     nav_writing: 'Writing',
+    nav_fanfiction: 'My Fanfiction',
+    nav_teaching: 'Teaching',
+    nav_illustrations: 'Illustrations',
     nav_quotes: 'Quotes',
     nav_travel: 'On the Road',
     nav_contact: 'Contact',
@@ -22,6 +25,19 @@ export const translations = {
     writing_title: 'Selected Writing',
     writing_sub: 'Essays and academic work exploring the Gothic, the strange, and the stories that stay with us.',
     piece_read: 'View',
+
+    teaching_label: 'Teaching',
+    teaching_title: 'Language Lessons',
+    teaching_text1: 'I firmly believe that obsession beats talent. Every single time.',
+    teaching_text2: 'The point of learning a foreign language is to be able to communicate.',
+    teaching_text3: "If you're having trouble with English, German, or French, or if you'd like to practice in a conversation-focused class, don't hesitate—feel free to contact me!",
+    teaching_text4: 'I offer personalized language lessons, either in one-on-one sessions or in small group classes (up to 3 people), depending on your needs.',
+    teaching_btn: 'Get In Touch',
+
+    illustrations_label: 'Also',
+    illustrations_title: 'Illustrations',
+    illustrations_text: 'Between essays and novels, I also draw. Follow along on Instagram for sketches, fan art, and everything in between.',
+    illustrations_btn: 'See My Art on Instagram',
 
     quotes_label: 'Words I Live By',
     quotes_title: 'A Few Favourite Lines',
@@ -50,6 +66,9 @@ export const translations = {
   hu: {
     nav_about: 'Rólam',
     nav_writing: 'Írások',
+    nav_fanfiction: 'Fanfictionjeim',
+    nav_teaching: 'Tanítás',
+    nav_illustrations: 'Illusztrációk',
     nav_quotes: 'Idézetek',
     nav_travel: 'Útjaim',
     nav_contact: 'Kapcsolat',
@@ -70,6 +89,19 @@ export const translations = {
     writing_title: 'Válogatott írások',
     writing_sub: 'Esszék és tudományos munkák a gótikus irodalomról, a furcsáról, és azokról a történetekről, amik bennünk maradnak.',
     piece_read: 'Megnézem',
+
+    teaching_label: 'Tanítás',
+    teaching_title: 'Nyelvórák',
+    teaching_text1: 'Szilárdan hiszem, hogy a megszállottság mindig legyőzi a tehetséget.',
+    teaching_text2: 'Egy idegen nyelv tanulásának a lényege, hogy tudj kommunikálni.',
+    teaching_text3: 'Ha nehézségeid vannak az angollal, némettel vagy franciával, vagy ha egy beszédközpontú órán szeretnél gyakorolni, ne habozz — nyugodtan keress meg!',
+    teaching_text4: 'Személyre szabott nyelvórákat kínálok, akár egyéni, akár kiscsoportos (max. 3 fő) formában, az igényeidtől függően.',
+    teaching_btn: 'Kapcsolatfelvétel',
+
+    illustrations_label: 'Emellett',
+    illustrations_title: 'Illusztrációk',
+    illustrations_text: 'Az esszék és regények mellett rajzolok is. Kövesd az Instagramon a vázlatokat, fan artokat és minden mást.',
+    illustrations_btn: 'Nézd Meg a Rajzaimat Instagramon',
 
     quotes_label: 'Amiben Hiszek',
     quotes_title: 'Néhány Kedvenc Sor',

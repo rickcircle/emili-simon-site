@@ -1,5 +1,5 @@
 ---
-title: Social Suicide and Faustian Bargains in Shoes
+title: Social Suicide and Faustian Bargains in Shiny Dance Shoes
 description: Bernice Bobs Her Hair meets Gossip Girl — a look at toxic mentor-protégé dynamics, a century apart.
 tag: Essay
 file: /uploads/bernice-and-gg.docx
