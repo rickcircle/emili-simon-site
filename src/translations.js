@@ -25,9 +25,6 @@ export const translations = {
 
     quotes_label: 'Words I Live By',
     quotes_title: 'A Few Favourite Lines',
-    quote1: 'Replace this with a line from your own writing, or a quote you love.',
-    quote2: "A second quote — from a favourite author, or a student's breakthrough moment.",
-    quote3: 'A third quote — something that captures why you teach, or why you write.',
 
     travel_label: 'Wanderlust',
     travel_title: 'Emili on the Road',
@@ -76,9 +73,6 @@ export const translations = {
 
     quotes_label: 'Amiben Hiszek',
     quotes_title: 'Néhány Kedvenc Sor',
-    quote1: 'Cseréld ezt egy sorra a saját írásodból, vagy egy idézetre, amit szeretsz.',
-    quote2: 'Egy második idézet — egy kedvenc szerzőtől, vagy egy diák áttörő pillanatától.',
-    quote3: 'Egy harmadik idézet — valami, ami megragadja, miért tanítasz vagy miért írsz.',
 
     travel_label: 'Utazási Vágy',
     travel_title: 'Emili Útjai',

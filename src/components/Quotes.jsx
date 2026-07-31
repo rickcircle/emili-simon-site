@@ -1,5 +1,29 @@
 import { useLanguage } from '../LanguageContext';
 
+const featured = {
+  text: 'I am no bird; and no net ensnares me; I am a free human being with an independent will, which I now exert to leave you.',
+  source: 'Charlotte Brontë, Jane Eyre',
+};
+
+const supporting = [
+  {
+    text: "He's more myself than I am. Whatever our souls are made of, his and mine are the same.",
+    source: 'Emily Brontë, Wuthering Heights',
+  },
+  {
+    text: 'Listen to them, the children of the night. What music they make!',
+    source: 'Bram Stoker, Dracula',
+  },
+  {
+    text: 'Beware; for I am fearless, and therefore powerful.',
+    source: 'Mary Shelley, Frankenstein',
+  },
+  {
+    text: 'There is a stubbornness about me that never can bear to be frightened at the will of others. My courage always rises at every attempt to intimidate me.',
+    source: 'Jane Austen, Pride and Prejudice',
+  },
+];
+
 export default function Quotes() {
   const { t } = useLanguage();
 
@@ -12,11 +36,16 @@ export default function Quotes() {
         </div>
         <div className="featured-quote reveal">
           <span className="quote-mark">&ldquo;</span>
-          <p>{t.quote1}</p>
+          <p>{featured.text}</p>
+          <span className="quote-source">{featured.source}</span>
         </div>
         <div className="quote-row reveal">
-          <div className="quote-card">&ldquo;{t.quote2}&rdquo;</div>
-          <div className="quote-card">&ldquo;{t.quote3}&rdquo;</div>
+          {supporting.map((q) => (
+            <div className="quote-card" key={q.source}>
+              <p>&ldquo;{q.text}&rdquo;</p>
+              <span className="quote-source">{q.source}</span>
+            </div>
+          ))}
         </div>
       </div>
     </section>
