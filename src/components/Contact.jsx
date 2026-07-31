@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { useLanguage } from '../LanguageContext';
 
-const FORMSPREE_ENDPOINT = 'https://formspree.io/f/YOUR_FORM_ID';
+const FORMSPREE_ENDPOINT = 'https://formspree.io/f/xykrabya';
 
 export default function Contact() {
   const { t } = useLanguage();

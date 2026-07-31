@@ -1,4 +1,5 @@
 import { useEffect } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { LanguageProvider } from './LanguageContext';
 import Header from './components/Header';
 import Hero from './components/Hero';
@@ -38,6 +39,7 @@ function App() {
         <Contact />
       </main>
       <Footer />
+      <Analytics />
     </LanguageProvider>
   );
 }
