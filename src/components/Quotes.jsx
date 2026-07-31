@@ -15,8 +15,8 @@ const supporting = [
     source: 'Bram Stoker, Dracula',
   },
   {
-    text: 'Beware; for I am fearless, and therefore powerful.',
-    source: 'Mary Shelley, Frankenstein',
+    text: 'Of course it is happening inside your head, Harry, but why on earth should that mean that it is not real?',
+    source: 'J.K. Rowling, Harry Potter and the Deathly Hallows',
   },
   {
     text: 'There is a stubbornness about me that never can bear to be frightened at the will of others. My courage always rises at every attempt to intimidate me.',
