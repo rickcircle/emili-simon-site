@@ -80,7 +80,7 @@ body::after {
 }
 .site-logo:hover { color: #b23a48; }
 
-.site-nav { display: flex; gap: 1.5rem; }
+.site-nav { display: flex; align-items: center; gap: 1.5rem; }
 .nav-item { position: relative; }
 .site-nav a {
   position: relative;
@@ -97,27 +97,36 @@ body::after {
   border-radius: 2px;
 }
 .nav-item:last-child a:hover { background: #b23a48; color: #f2e6da; }
-.nav-item:not(:last-child) a:hover { color: #f2e6da; }
+.nav-item:not(:last-child) a { padding-bottom: 10px; transition: color 0.25s ease, letter-spacing 0.25s ease; }
+.nav-item:not(:last-child) a:hover { color: #f2e6da; letter-spacing: 0.16em; }
 .nav-item:not(:last-child) a.active { color: #f2e6da; }
-.nav-item:not(:last-child) a.active::after {
-  content: ''; position: absolute; left: 0; right: 0; bottom: -10px; height: 4px;
+.nav-item:not(:last-child) a::after {
+  content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 4px;
   background: repeating-linear-gradient(115deg, #b23a48 0px, #b23a48 1.5px, transparent 1.5px, transparent 4px);
+  transform: scaleX(0); transition: transform 0.3s ease;
+}
+.nav-item:not(:last-child) a:hover::after,
+.nav-item:not(:last-child) a.active::after {
+  transform: scaleX(1);
 }
 .nav-item:last-child a.active { background: #b23a48; color: #f2e6da; }
 
 /* === NAV DROPDOWN === */
 .nav-dropdown {
   display: none; position: absolute; top: 100%; left: 50%; transform: translateX(-50%);
-  margin-top: 14px; background: rgba(20,16,17,0.98); border: 1px solid rgba(178,58,72,0.3);
-  border-radius: 2px; padding: 0.6rem 0; min-width: 160px; z-index: 50;
-  box-shadow: 0 12px 28px rgba(0,0,0,0.5);
+  padding-top: 14px; min-width: 160px; z-index: 50;
 }
 .nav-item:hover .nav-dropdown { display: block; }
+.nav-dropdown-inner {
+  background: rgba(20,16,17,0.98); border: 1px solid rgba(178,58,72,0.3);
+  border-radius: 2px; padding: 0.6rem 0;
+  box-shadow: 0 12px 28px rgba(0,0,0,0.5);
+}
 .nav-dropdown a {
   display: block; padding: 0.5rem 1.1rem; font-size: 0.78rem; white-space: nowrap;
   text-transform: none; letter-spacing: 0.04em;
 }
-.nav-dropdown a:hover { color: #f2e6da; background: rgba(178,58,72,0.15); }
+.nav-dropdown a:hover { color: #f2e6da; background: rgba(178,58,72,0.15); letter-spacing: 0.04em; }
 .mobile-sub-link { padding-left: 1.25rem !important; font-size: 0.82rem !important; opacity: 0.8; }
 
 /* === LANGUAGE SWITCHER === */

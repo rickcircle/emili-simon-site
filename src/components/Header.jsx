@@ -47,11 +47,13 @@ export default function Header() {
               <a href={item.href} className={active === item.href ? 'active' : ''}>{item.label}</a>
               {item.sub && (
                 <div className="nav-dropdown">
-                  {item.sub.map((s) => (
-                    <a key={s.href} href={s.href} target={s.external ? '_blank' : undefined} rel={s.external ? 'noopener noreferrer' : undefined}>
-                      {s.label}
-                    </a>
-                  ))}
+                  <div className="nav-dropdown-inner">
+                    {item.sub.map((s) => (
+                      <a key={s.href} href={s.href} target={s.external ? '_blank' : undefined} rel={s.external ? 'noopener noreferrer' : undefined}>
+                        {s.label}
+                      </a>
+                    ))}
+                  </div>
                 </div>
               )}
             </div>
