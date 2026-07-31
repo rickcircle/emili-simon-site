@@ -341,11 +341,7 @@ main { padding-top: 0; }
 .colophon .hero-rule { margin: 1.5rem auto; }
 .footer-logo { font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; font-weight: 400; color: #f2e6da; }
 .colophon-tagline { font-family: 'Cormorant Garamond', serif; font-style: italic; color: #b5a99a; margin-top: 0.4rem; }
-.colophon-links { margin-top: 1.75rem; font-size: 0.92rem; }
-.colophon-links a { color: #b0a394; }
-.colophon-links a:hover { color: #cf6a78; }
-.colophon-sep { margin: 0 0.75rem; color: #6e6459; }
-.social-icons { display: flex; justify-content: center; gap: 0.9rem; margin-top: 1.5rem; }
+.social-icons { display: flex; justify-content: center; gap: 0.9rem; margin-top: 1.75rem; }
 .social-icon {
   width: 42px; height: 42px; border-radius: 50%; border: 1px solid rgba(178,58,72,0.4);
   display: flex; align-items: center; justify-content: center; color: #cf6a78;
