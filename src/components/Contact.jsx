@@ -27,18 +27,17 @@ export default function Contact() {
   return (
     <section className="section section-navy" id="contact">
       <div className="container">
-        <div className="section-header reveal">
-          <span className="section-label"><span className="chapter-num">VII</span>{t.contact_label}</span>
+        <div className="section-header">
           <h2 className="section-title">{t.contact_title}</h2>
           <p className="section-text">{t.contact_sub}</p>
         </div>
 
         {sent ? (
-          <div className="form-success reveal">
+          <div className="form-success">
             <p>{t.form_success}</p>
           </div>
         ) : (
-          <form className="booking-form reveal" onSubmit={handleSubmit}>
+          <form className="booking-form" onSubmit={handleSubmit}>
             <div className="form-group">
               <label htmlFor="name">{t.field_name}</label>
               <input type="text" id="name" name="name" placeholder="Jane Doe" required />

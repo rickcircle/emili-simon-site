@@ -5,8 +5,7 @@ export default function Illustrations() {
 
   return (
     <section className="section" id="illustrations">
-      <div className="container illustrations-body reveal">
-        <span className="section-label"><span className="chapter-num">IV</span>{t.illustrations_label}</span>
+      <div className="container illustrations-body">
         <h2 className="section-title">{t.illustrations_title}</h2>
         <p className="section-text illustrations-text">{t.illustrations_text}</p>
         <a href="https://www.instagram.com/e_strange_art" target="_blank" rel="noopener noreferrer" className="btn btn-outline">

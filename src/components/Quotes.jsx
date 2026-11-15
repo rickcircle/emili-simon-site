@@ -30,23 +30,24 @@ export default function Quotes() {
   return (
     <section className="section section-purple" id="quotes">
       <div className="container">
-        <div className="section-header reveal">
-          <span className="section-label"><span className="chapter-num">V</span>{t.quotes_label}</span>
+        <div className="section-header">
           <h2 className="section-title">{t.quotes_title}</h2>
         </div>
-        <div className="featured-quote reveal">
-          <span className="quote-mark">&ldquo;</span>
-          <p>{featured.text}</p>
-          <span className="quote-source">{featured.source}</span>
-        </div>
-        <div className="quote-row reveal">
-          {supporting.map((q) => (
-            <div className="quote-card" key={q.source}>
-              <p>&ldquo;{q.text}&rdquo;</p>
-              <span className="quote-source">{q.source}</span>
-            </div>
-          ))}
-        </div>
+        <figure className="featured-quote" lang="en">
+          <blockquote><p>“{featured.text}”</p></blockquote>
+          <figcaption className="quote-source">{featured.source}</figcaption>
+        </figure>
+        <details className="more-quotes">
+          <summary>{t.quotes_more}</summary>
+          <div className="quote-row" lang="en">
+            {supporting.map((q) => (
+              <figure className="quote-card" key={q.source}>
+                <blockquote><p>“{q.text}”</p></blockquote>
+                <figcaption className="quote-source">{q.source}</figcaption>
+              </figure>
+            ))}
+          </div>
+        </details>
       </div>
     </section>
   );

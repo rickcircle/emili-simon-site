@@ -22,18 +22,27 @@ export default function Travel() {
   return (
     <section className="section section-forest" id="travel">
       <div className="container">
-        <div className="section-header reveal">
-          <span className="section-label"><span className="chapter-num">VI</span>{t.travel_label}</span>
+        <div className="section-header">
           <h2 className="section-title">{t.travel_title}</h2>
           <p className="section-text">{t.travel_sub}</p>
         </div>
-        <div className="travel-grid reveal">
-          {photos.map((file) => (
+        <div className="travel-grid">
+          {photos.slice(0, 6).map((file) => (
             <div className="travel-photo" key={file}>
-              <img src={`/images/travel/${file}`} alt="Emili on the road" loading="lazy" />
+              <img src={`/images/travel/${file}`} alt={t.travel_alt} loading="lazy" />
             </div>
           ))}
         </div>
+        <details className="more-photos">
+          <summary>{t.travel_more}</summary>
+          <div className="travel-grid">
+            {photos.slice(6).map((file) => (
+              <div className="travel-photo" key={file}>
+                <img src={`/images/travel/${file}`} alt={t.travel_alt} loading="lazy" />
+              </div>
+            ))}
+          </div>
+        </details>
       </div>
     </section>
   );
