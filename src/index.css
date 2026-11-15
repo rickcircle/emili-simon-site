@@ -87,6 +87,7 @@ img { display: block; max-width: 100%; }
   font-size: 0.89rem;
   transition: background-color 160ms ease, color 160ms ease;
 }
+.nav-external { margin-inline-start: 0.25rem; color: var(--rose); }
 .site-nav a:hover { color: var(--paper); background: #ffffff0b; }
 .site-nav a[aria-current] { color: var(--paper); background: var(--wine-deep); box-shadow: inset 0 0 0 1px var(--line); }
 .header-right { grid-column: 3; grid-row: 1; justify-self: end; gap: 0.25rem; }
@@ -224,7 +225,6 @@ img { display: block; max-width: 100%; }
 .writing-piece h3 { max-width: 25ch; margin-top: 0.5rem; overflow-wrap: anywhere; font-size: clamp(1.6rem, 3vw, 2.3rem); line-height: 1.08; }
 .piece-description { margin-top: 0.65rem; max-width: 44ch; color: var(--light-text); }
 .writing-piece .text-link { align-self: flex-start; margin-top: 0.55rem; }
-.fanfiction-link { margin-top: 1rem; color: var(--rose); }
 
 .teaching-section {
   background: radial-gradient(ellipse at 19% 38%, #481529, var(--wine-deep) 68%);
@@ -358,7 +358,7 @@ body:has(.photo-viewer[open]) { overflow: hidden; }
 .footer-bottom { margin-top: 0.75rem; text-align: center; }
 .footer-bottom a { text-decoration: underline; text-underline-offset: 0.2em; }
 
-@media (max-width: 57rem) {
+@media (max-width: 62rem) {
   .header-inner { grid-template-columns: minmax(0, 1fr) auto; min-height: 4rem; }
   .header-right { grid-column: 2; }
   .hamburger { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px; }

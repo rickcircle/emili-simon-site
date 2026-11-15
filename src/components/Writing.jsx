@@ -75,9 +75,6 @@ export default function Writing() {
           </div>
         </article>
         {creativePieces.length > 0 && <WritingPieces entries={creativePieces} />}
-        <a href="https://www.wattpad.com/user/thepoppymeldrum" target="_blank" rel="noopener noreferrer" className="text-link fanfiction-link">
-          {t.writing_fanfiction} <span aria-hidden="true">↗</span>
-        </a>
       </div>
     </section>
   );

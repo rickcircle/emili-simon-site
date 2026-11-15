@@ -1,7 +1,15 @@
 import { useEffect, useRef, useState } from 'react';
 import { useLanguage } from '../LanguageContext';
 
-const navIds = ['writing', 'teaching', 'about', 'travel', 'academic', 'contact'];
+const navItems = [
+  { id: 'writing' },
+  { id: 'fanfiction', url: 'https://www.wattpad.com/user/thepoppymeldrum' },
+  { id: 'teaching' },
+  { id: 'about' },
+  { id: 'travel' },
+  { id: 'academic' },
+  { id: 'contact' },
+];
 
 export default function Header() {
   const { lang, setLang, t } = useLanguage();
@@ -77,9 +85,17 @@ export default function Header() {
             </button>
           </div>
           <nav id="site-navigation" className={open ? 'site-nav open' : 'site-nav'} aria-label={t.navigation}>
-            {navIds.map((id) => (
-              <a key={id} href={`#${id}`} aria-current={active === id ? 'location' : undefined} onClick={() => setOpen(false)}>
+            {navItems.map(({ id, url }) => (
+              <a
+                key={id}
+                href={url ?? `#${id}`}
+                target={url ? '_blank' : undefined}
+                rel={url ? 'noopener noreferrer' : undefined}
+                aria-current={active === id ? 'location' : undefined}
+                onClick={() => setOpen(false)}
+              >
                 {t[`nav_${id}`]}
+                {url && <span className="nav-external" aria-hidden="true">↗</span>}
               </a>
             ))}
           </nav>
