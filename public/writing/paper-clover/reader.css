@@ -1,0 +1,35 @@
+:root {
+  color-scheme: light;
+  --paper: #f8f1e6;
+  --ink: #2a2722;
+  --green: #1b3429;
+  --muted: #625547;
+  --line: #d3c4ac;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); }
+a { color: inherit; text-underline-offset: 0.25em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+.masthead { background: var(--green); color: #fbefcf; }
+.masthead-inner, .reader { width: min(100% - 2.25rem, 42rem); margin-inline: auto; }
+.masthead-inner { min-height: 4.75rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.35rem 1rem; }
+.book-name { font: 1.5rem/1.2 Georgia, serif; text-decoration: none; }
+.back, .chapters a, .chapter-turn a { display: inline-flex; align-items: center; min-height: 44px; }
+.back, .chapters, .chapter-turn, .notes summary, .byline, .rights { font: 0.92rem/1.5 system-ui, sans-serif; }
+.reader { padding-block: clamp(2.5rem, 6vw, 4.25rem); }
+.chapters { margin-bottom: clamp(2.25rem, 6vw, 4rem); border-block: 1px solid var(--line); }
+.chapters ul { display: flex; flex-wrap: wrap; gap: 0 1rem; padding: 0; margin: 0; list-style: none; }
+.chapters a[aria-current='page'] { color: var(--green); font-weight: 700; text-decoration-thickness: 2px; }
+.chapter-heading { border-bottom: 1px solid var(--line); padding-bottom: 1.25rem; margin-bottom: 1.75rem; }
+.chapter-heading h1 { margin: 0 0 0.65rem; color: var(--green); font: 400 clamp(2.1rem, 6vw, 4.1rem)/1.07 Georgia, serif; }
+.byline, .rights { margin: 0; color: var(--muted); }
+.manuscript { font: clamp(1.105rem, 2.7vw, 1.24rem)/1.72 Georgia, serif; overflow-wrap: break-word; }
+.manuscript p { margin: 0 0 1.1em; }
+.manuscript .pov { color: var(--green); font-weight: 700; }
+.chapter-turn { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0 1rem; padding-top: 0.35rem; margin-top: 2rem; border-top: 1px solid var(--line); }
+.notes { margin-top: 1rem; color: var(--muted); }
+.notes summary { display: list-item; width: fit-content; min-height: 44px; padding-block: 0.55rem; cursor: pointer; }
+.notes p, .notes ul { font: 1rem/1.55 Georgia, serif; }
+.notes ul { padding-left: 1.4rem; }
+.rights { margin-top: 1.3rem; }

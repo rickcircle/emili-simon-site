@@ -31,6 +31,21 @@ export default function Writing() {
           <h2 className="section-title">{t.writing_title}</h2>
           <p className="section-text">{t.writing_sub}</p>
         </div>
+        <article className="paper-clover">
+          <div className="clover-cover" aria-hidden="true">
+            <span className="clover-emblem"><i></i><i></i><i></i><i></i></span>
+            <span className="clover-cover-title">Paper<br />Clover</span>
+            <span className="clover-cover-author">Emili Simon</span>
+          </div>
+          <div className="clover-feature">
+            <p className="clover-genres">{t.clover_genres}</p>
+            <h3 lang="en">Paper Clover</h3>
+            <p className="clover-blurb">{t.clover_blurb}</p>
+            <p className="clover-contents">{t.clover_contents}</p>
+            <a href="/writing/paper-clover/" className="btn clover-button">{t.clover_read} <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+        <h3 className="writing-archive-title">{t.writing_more}</h3>
         <div className="writing-grid">
           {pieces.map((piece, index) => {
             const format = piece.file.split('?')[0].split('.').at(-1)?.toUpperCase();

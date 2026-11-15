@@ -217,3 +217,62 @@ img { display: block; max-width: 100%; }
 @media (prefers-reduced-motion: reduce) {
   .btn { transition: none; }
 }
+
+.paper-clover {
+  display: grid;
+  grid-template-columns: minmax(12rem, 0.75fr) minmax(0, 1.25fr);
+  align-items: center;
+  gap: clamp(1.75rem, 6vw, 5rem);
+  margin-bottom: clamp(2.5rem, 7vw, 5rem);
+  padding: clamp(1.5rem, 6vw, 4.75rem);
+  background: #172620;
+  color: var(--paper);
+}
+.clover-cover {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: clamp(0.65rem, 1.75vw, 1.25rem);
+  width: min(100%, 18rem);
+  margin-inline: auto;
+  aspect-ratio: 3 / 4;
+  padding: 1.5rem 0.75rem;
+  border: 1px solid #baab7d;
+  background: radial-gradient(ellipse at 52% 30%, #3a5140, #1e3328 76%);
+  box-shadow: -0.5rem 0.8rem 1.45rem #08120d80;
+  color: #f2e2b6;
+  text-align: center;
+}
+.clover-cover::before {
+  position: absolute;
+  inset: 0.5rem;
+  border: 1px solid #baab7d60;
+  content: '';
+}
+.clover-emblem {
+  display: grid;
+  grid-template-columns: repeat(2, 0.7rem);
+  grid-template-rows: repeat(2, 0.7rem);
+  gap: 0.1rem;
+  transform: rotate(14deg);
+}
+.clover-emblem i { border: 1px solid currentColor; border-radius: 65% 65% 16% 65%; }
+.clover-emblem i:nth-child(2) { transform: rotate(90deg); }
+.clover-emblem i:nth-child(3) { transform: rotate(-90deg); }
+.clover-emblem i:nth-child(4) { transform: rotate(180deg); }
+.clover-cover-title { font: 500 clamp(2.4rem, 5vw, 4.35rem)/0.84 var(--serif); }
+.clover-cover-author { font: 600 1.05rem/1.3 var(--serif); }
+.clover-genres { color: #eddbab; font-size: 0.88rem; font-weight: 700; }
+.clover-feature h3 { margin-block: 0.3rem 0.65rem; font-size: clamp(3rem, 6.8vw, 6.25rem); line-height: 0.9; letter-spacing: -0.045em; }
+.clover-blurb { max-width: 45ch; }
+.clover-contents { margin-top: 1rem; color: #d6d3bd; font-size: 0.92rem; }
+.clover-button { margin-top: 0.85rem; gap: 0.6rem; color: #19251e; background: #e8d7ab; }
+.clover-button:hover { background: #fff0c6; }
+.paper-clover :focus-visible { outline-color: #f5e4ba; }
+.writing-archive-title { margin-bottom: 0.75rem; font-size: clamp(1.75rem, 3vw, 2.5rem); }
+
+@media (max-width: 43rem) {
+  .paper-clover { grid-template-columns: minmax(0, 1fr); }
+  .clover-cover { width: min(58%, 13rem); }
+}
