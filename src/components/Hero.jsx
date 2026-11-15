@@ -16,7 +16,7 @@ export default function Hero() {
           </div>
         </div>
         <div className="hero-image">
-          <img src="/images/hero-portrait.jpg" alt={t.hero_alt} width="717" height="394" fetchPriority="high" />
+          <img src="/images/emili_main.jpeg" alt={t.hero_alt} width="1050" height="1400" fetchPriority="high" />
         </div>
       </div>
     </section>

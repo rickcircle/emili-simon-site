@@ -4,7 +4,7 @@ export default function Teaching() {
   const { t } = useLanguage();
 
   return (
-    <section className="section section-paper teaching-section" id="teaching">
+    <section className="section teaching-section" id="teaching">
       <div className="container teaching-grid">
         <div className="teaching-body">
           <h2 className="section-title">{t.teaching_title}</h2>

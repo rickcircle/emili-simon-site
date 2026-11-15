@@ -25,7 +25,7 @@ export default function Writing() {
   const { t } = useLanguage();
 
   return (
-    <section className="section section-paper" id="writing">
+    <section className="section writing-section" id="writing">
       <div className="container">
         <div className="section-header">
           <h2 className="section-title">{t.writing_title}</h2>
