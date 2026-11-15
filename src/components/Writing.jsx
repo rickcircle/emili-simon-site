@@ -56,11 +56,11 @@ export default function Writing() {
   return (
     <section className="section writing-section" id="writing">
       <div className="container">
-        <div className="section-header">
-          <h2 className="section-title">{t.writing_title}</h2>
-          <p className="section-text">{t.writing_sub}</p>
+        <div className="section-header writing-header">
+          <p className="writing-kicker">{t.writing_title}</p>
+          <h2 className="section-title">{t.writing_sub}</h2>
         </div>
-        <article className="paper-clover">
+        <article className="paper-clover" aria-labelledby="paper-clover-title">
           <div className="clover-cover" aria-hidden="true">
             <span className="clover-emblem"><i></i><i></i><i></i><i></i></span>
             <span className="clover-cover-title">Paper<br />Clover</span>
@@ -68,7 +68,7 @@ export default function Writing() {
           </div>
           <div className="clover-feature">
             <p className="clover-genres">{t.clover_genres}</p>
-            <h3 lang="en">Paper Clover</h3>
+            <h3 lang="en" id="paper-clover-title">Paper Clover</h3>
             <p className="clover-blurb">{t.clover_blurb}</p>
             <p className="clover-contents">{t.clover_contents}</p>
             <a href="/writing/paper-clover/" className="btn clover-button">{t.clover_read} <span aria-hidden="true">→</span></a>

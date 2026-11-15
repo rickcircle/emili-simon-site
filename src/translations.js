@@ -24,7 +24,7 @@ export const translations = {
     about_text1: "Emili Simon is a fantasy, horror, and romantic comedy writer who practiced her way into writing novels through fanfictions and essays. She's endlessly fond of the English language, in love with English, American, Scottish, and Irish culture and literature, and always up for a good linguistics pun. Her favorites are morally grey, misunderstood characters, strange outcasts, and fiercely independent individuals.",
     about_text2: "When she isn't studying at university, she's grabbing a backpack and getting on a plane — or working off the cookies and pumpkin spice lattes of a desk-bound week at barre class.",
     about_btn: 'Say Hello',
-    about_alt: 'Portrait of Emili Simon',
+    about_alt: 'Emili Simon beside a stone wall',
 
     writing_title: 'Creative Writing',
     writing_sub: 'Fiction and fanfiction by Emili Simon.',
@@ -40,7 +40,7 @@ export const translations = {
 
     teaching_title: 'Language Lessons',
     teaching_btn: 'Enquire about lessons',
-    teaching_languages: 'English · German · French',
+    teaching_languages: ['English', 'German', 'French'],
     teaching_intro: 'Personalised lessons with a focus on conversation and using the language in everyday situations.',
     teaching_individual: 'One-to-one lessons',
     teaching_group: 'Small groups of up to three',
@@ -57,6 +57,11 @@ export const translations = {
     gallery_wall_portrait: 'Emili Simon beside a stone wall',
     gallery_glasses_portrait: 'Emili Simon wearing black glasses',
     travel_more: 'More travel photos',
+    gallery_title: 'Photograph viewer',
+    gallery_open: 'Open photograph',
+    gallery_close: 'Close',
+    gallery_prev: 'Previous photograph',
+    gallery_next: 'Next photograph',
     travel_alt: 'A photograph from Emili’s travels',
     travel_sub: 'Portraits and snapshots from the places that feed the stories.',
 
@@ -92,7 +97,7 @@ export const translations = {
     nav_teaching: 'Nyelvórák',
     nav_contact: 'Kapcsolat',
 
-    hero_title: 'Gótikus történetek',
+    hero_title: 'Gothic Tales',
     hero_sub: 'Fantasy, horror és romantika.',
     hero_btn1: 'Írásaim',
     hero_btn2: 'Nyelvórák',
@@ -101,7 +106,7 @@ export const translations = {
     about_text1: 'Simon Emili fantasy, horror és romantikus vígjáték író, aki fanfictionökön és esszéken keresztül gyakorolta be magát a regényírásba. Végtelenül szereti az angol nyelvet, szerelmes az angol, amerikai, skót és ír kultúrába és irodalomba, és mindig nyitott egy jó nyelvi szóviccre. Kedvencei az erkölcsileg szürke, félreértett karakterek, a különc kívülállók és a szenvedélyesen független egyéniségek.',
     about_text2: 'Amikor épp nem az egyetemen tanul, hátizsákot ragad és felszáll egy repülőre — vagy egy asztalhoz kötött hét sütijeit és tökös fűszeres lattéit dolgozza le egy barre órán.',
     about_btn: 'Írj nekem',
-    about_alt: 'Emili Simon portréja',
+    about_alt: 'Emili Simon egy kőfal előtt',
 
     writing_title: 'Saját írásaim',
     writing_sub: 'Emili Simon történetei és fanfictionjei.',
@@ -117,7 +122,7 @@ export const translations = {
 
     teaching_title: 'Nyelvórák',
     teaching_btn: 'Érdeklődöm a nyelvórákról',
-    teaching_languages: 'Angol · Német · Francia',
+    teaching_languages: ['Angol', 'Német', 'Francia'],
     teaching_intro: 'Személyre szabott, beszédközpontú órák, hogy magabiztosabban használd a nyelvet a mindennapokban.',
     teaching_individual: 'Egyéni órák',
     teaching_group: 'Legfeljebb 3 fős csoportok',
@@ -134,6 +139,11 @@ export const translations = {
     gallery_wall_portrait: 'Emili Simon egy kőfal előtt',
     gallery_glasses_portrait: 'Emili Simon fekete szemüvegben',
     travel_more: 'További utazási fotók',
+    gallery_title: 'Képnézegető',
+    gallery_open: 'Kép megnyitása',
+    gallery_close: 'Bezárás',
+    gallery_prev: 'Előző kép',
+    gallery_next: 'Következő kép',
     travel_alt: 'Részlet Emili utazásaiból',
     travel_sub: 'Portrék és pillanatképek azokról a helyekről, amelyek a történeteimet inspirálják.',
 

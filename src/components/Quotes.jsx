@@ -24,6 +24,15 @@ const supporting = [
   },
 ];
 
+function QuoteCard({ quote }) {
+  return (
+    <figure className="quote-card">
+      <blockquote><p>“{quote.text}”</p></blockquote>
+      <figcaption className="quote-source">{quote.source}</figcaption>
+    </figure>
+  );
+}
+
 export default function Quotes() {
   const { t } = useLanguage();
 
@@ -37,15 +46,13 @@ export default function Quotes() {
           <blockquote><p>“{featured.text}”</p></blockquote>
           <figcaption className="quote-source">{featured.source}</figcaption>
         </figure>
+        <div className="quote-row" lang="en">
+          {supporting.slice(0, 2).map((quote) => <QuoteCard key={quote.source} quote={quote} />)}
+        </div>
         <details className="more-quotes">
           <summary>{t.quotes_more}</summary>
           <div className="quote-row" lang="en">
-            {supporting.map((q) => (
-              <figure className="quote-card" key={q.source}>
-                <blockquote><p>“{q.text}”</p></blockquote>
-                <figcaption className="quote-source">{q.source}</figcaption>
-              </figure>
-            ))}
+            {supporting.slice(2).map((quote) => <QuoteCard key={quote.source} quote={quote} />)}
           </div>
         </details>
       </div>

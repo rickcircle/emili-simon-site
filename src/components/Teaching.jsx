@@ -8,7 +8,9 @@ export default function Teaching() {
       <div className="container teaching-grid">
         <div className="teaching-body">
           <h2 className="section-title">{t.teaching_title}</h2>
-          <p className="teaching-languages">{t.teaching_languages}</p>
+          <ul className="teaching-languages" aria-label={t.language}>
+            {t.teaching_languages.map((language) => <li key={language}>{language}</li>)}
+          </ul>
           <p className="section-text">{t.teaching_intro}</p>
           <ul className="teaching-formats">
             <li>{t.teaching_individual}</li>
