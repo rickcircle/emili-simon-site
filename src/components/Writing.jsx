@@ -21,6 +21,35 @@ const pieces = Object.values(files)
   .filter((piece) => piece.file && piece.title)
   .sort((a, b) => Number(a.order) - Number(b.order));
 
+function WritingPieces({ entries }) {
+  const { t } = useLanguage();
+
+  return (
+    <div className="writing-grid">
+      {entries.map((piece) => {
+        const format = piece.file.split('?')[0].split('.').at(-1)?.toUpperCase();
+        return (
+          <article className="writing-piece" key={piece.file}>
+            <p className="piece-type">{t.piece_tags[piece.tag] ?? piece.tag}</p>
+            <h3>{piece.title}</h3>
+            {piece.description && <p className="piece-description">{piece.description}</p>}
+            <a href={piece.file} target="_blank" rel="noopener noreferrer" className="text-link">
+              {t.piece_read}{format && ` (${format})`} <span aria-hidden="true">↗</span>
+            </a>
+          </article>
+        );
+      })}
+    </div>
+  );
+}
+
+function isCreative(piece) {
+  return piece.section ? piece.section === 'creative' : ['Fiction', 'Poetry'].includes(piece.tag);
+}
+
+const creativePieces = pieces.filter(isCreative);
+const academicPieces = pieces.filter((piece) => !isCreative(piece));
+
 export default function Writing() {
   const { t } = useLanguage();
 
@@ -45,25 +74,26 @@ export default function Writing() {
             <a href="/writing/paper-clover/" className="btn clover-button">{t.clover_read} <span aria-hidden="true">→</span></a>
           </div>
         </article>
-        <h3 className="writing-archive-title">{t.writing_more}</h3>
-        <div className="writing-grid">
-          {pieces.map((piece, index) => {
-            const format = piece.file.split('?')[0].split('.').at(-1)?.toUpperCase();
-            return (
-              <article className={index === 0 ? 'writing-piece writing-featured' : 'writing-piece'} key={piece.file}>
-                <p className="piece-type">{t.piece_tags[piece.tag] ?? piece.tag}</p>
-                <h3>{piece.title}</h3>
-                {piece.description && <p className="piece-description">{piece.description}</p>}
-                <a href={piece.file} target="_blank" rel="noopener noreferrer" className="text-link">
-                  {t.piece_read}{format && ` (${format})`} <span aria-hidden="true">↗</span>
-                </a>
-              </article>
-            );
-          })}
-        </div>
+        {creativePieces.length > 0 && <WritingPieces entries={creativePieces} />}
         <a href="https://www.wattpad.com/user/thepoppymeldrum" target="_blank" rel="noopener noreferrer" className="text-link fanfiction-link">
           {t.writing_fanfiction} <span aria-hidden="true">↗</span>
         </a>
+      </div>
+    </section>
+  );
+}
+
+export function AcademicWriting() {
+  const { t } = useLanguage();
+
+  return (
+    <section className="section academic-section" id="academic">
+      <div className="container">
+        <div className="section-header">
+          <h2 className="section-title">{t.writing_more}</h2>
+          <p className="section-text">{t.academic_intro}</p>
+        </div>
+        <WritingPieces entries={academicPieces} />
       </div>
     </section>
   );

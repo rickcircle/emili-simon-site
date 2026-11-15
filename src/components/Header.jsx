@@ -1,52 +1,94 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { useLanguage } from '../LanguageContext';
 
-const navIds = ['about', 'writing', 'teaching', 'contact'];
+const navIds = ['writing', 'teaching', 'about', 'travel', 'academic', 'contact'];
 
 export default function Header() {
   const { lang, setLang, t } = useLanguage();
   const [open, setOpen] = useState(false);
-  const [active, setActive] = useState('');
+  const [active, setActive] = useState('top');
+  const header = useRef(null);
+  const progress = useRef(null);
+  const toggle = useRef(null);
 
   useEffect(() => {
     const sections = Array.from(document.querySelectorAll('main > section[id]'));
-    const observer = new IntersectionObserver(
-      (entries) => {
-        for (const entry of entries) {
-          if (entry.isIntersecting) setActive(entry.target.id);
-        }
-      },
-      { rootMargin: '-20% 0px -79% 0px' }
-    );
-    sections.forEach((section) => observer.observe(section));
-    return () => observer.disconnect();
+    let frame = 0;
+
+    function update() {
+      frame = 0;
+      const root = document.documentElement;
+      const maxScroll = root.scrollHeight - window.innerHeight;
+      const scroll = Math.max(0, window.scrollY);
+      const ratio = maxScroll > 0 ? Math.min(scroll / maxScroll, 1) : 0;
+      const readingLine = header.current.offsetHeight + Math.min(120, window.innerHeight * 0.2);
+      let current = sections[0];
+
+      for (const section of sections) {
+        if (section.getBoundingClientRect().top > readingLine) break;
+        current = section;
+      }
+
+      progress.current.style.transform = `scaleX(${ratio})`;
+      setActive(maxScroll > 0 && maxScroll - scroll <= 2 ? sections.at(-1).id : current.id);
+    }
+
+    function schedule() {
+      if (!frame) frame = window.requestAnimationFrame(update);
+    }
+
+    const resize = new ResizeObserver(schedule);
+    resize.observe(document.body);
+    window.addEventListener('scroll', schedule, { passive: true });
+    window.addEventListener('resize', schedule);
+    schedule();
+
+    return () => {
+      resize.disconnect();
+      window.removeEventListener('scroll', schedule);
+      window.removeEventListener('resize', schedule);
+      window.cancelAnimationFrame(frame);
+    };
   }, []);
 
   return (
-    <header className="site-header" onKeyDown={(event) => {
-      if (event.key !== 'Escape' || !open) return;
-      setOpen(false);
-      document.getElementById('menu-toggle').focus();
-    }}>
-      <div className="container header-inner">
-        <a href="#top" className="site-logo" onClick={() => setOpen(false)}>Emili Simon</a>
-        <div className="header-right">
-          <div className="lang-switcher" role="group" aria-label={t.language}>
-            <button type="button" lang="en" aria-label="English" aria-pressed={lang === 'en'} onClick={() => setLang('en')}>EN</button>
-            <button type="button" lang="hu" aria-label="Magyar" aria-pressed={lang === 'hu'} onClick={() => setLang('hu')}>HU</button>
-          </div>
-          <button type="button" id="menu-toggle" className="hamburger" aria-label={t.menu} aria-expanded={open} aria-controls="site-navigation" onClick={() => setOpen(!open)}>
-            <span></span><span></span><span></span>
-          </button>
-        </div>
-        <nav id="site-navigation" className={open ? 'site-nav open' : 'site-nav'} aria-label={t.navigation}>
-          {navIds.map((id) => (
-            <a key={id} href={`#${id}`} aria-current={active === id ? 'location' : undefined} onClick={() => setOpen(false)}>
-              {t[`nav_${id}`]}
+    <>
+      <header className="site-header" ref={header} onKeyDown={(event) => {
+        if (event.key !== 'Escape' || !open) return;
+        setOpen(false);
+        toggle.current.focus();
+      }}>
+        <div className="container header-inner">
+          <div className="header-location">
+            <a href="#top" className="site-logo" aria-label={t.nav_top} onClick={() => setOpen(false)}>
+              <span className="nav-moon" aria-hidden="true"></span>
             </a>
-          ))}
-        </nav>
-      </div>
-    </header>
+            <span className="site-location" aria-label={`${t.current_section} ${t[`nav_${active}`]}`}>
+              {t[`nav_${active}`]}
+            </span>
+          </div>
+          <div className="header-right">
+            <div className="lang-switcher" role="group" aria-label={t.language}>
+              <button type="button" lang="en" aria-label="English" aria-pressed={lang === 'en'} onClick={() => setLang('en')}>EN</button>
+              <button type="button" lang="hu" aria-label="Magyar" aria-pressed={lang === 'hu'} onClick={() => setLang('hu')}>HU</button>
+            </div>
+            <button type="button" ref={toggle} id="menu-toggle" className="hamburger" aria-label={t.menu} aria-expanded={open} aria-controls="site-navigation" onClick={() => setOpen(!open)}>
+              <span></span><span></span><span></span>
+            </button>
+          </div>
+          <nav id="site-navigation" className={open ? 'site-nav open' : 'site-nav'} aria-label={t.navigation}>
+            {navIds.map((id) => (
+              <a key={id} href={`#${id}`} aria-current={active === id ? 'location' : undefined} onClick={() => setOpen(false)}>
+                {t[`nav_${id}`]}
+              </a>
+            ))}
+          </nav>
+        </div>
+        <div className="scroll-track" aria-hidden="true"><span ref={progress}></span></div>
+      </header>
+      <a href="#top" className="back-to-top" onClick={() => setOpen(false)}>
+        <span aria-hidden="true">↑</span><span>{t.back_to_top}</span>
+      </a>
+    </>
   );
 }

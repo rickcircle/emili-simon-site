@@ -20,13 +20,19 @@ export default function Travel() {
   const { t } = useLanguage();
 
   return (
-    <section className="section section-forest" id="travel">
+    <section className="section" id="travel">
       <div className="container">
         <div className="section-header">
           <h2 className="section-title">{t.travel_title}</h2>
           <p className="section-text">{t.travel_sub}</p>
         </div>
         <div className="travel-grid">
+          <div className="travel-photo portrait-photo">
+            <img src="/images/meet-emili.jpg" width="900" height="1200" alt={t.gallery_wall_portrait} loading="lazy" />
+          </div>
+          <div className="travel-photo portrait-photo">
+            <img src="/images/emili_main.jpeg" width="1050" height="1400" alt={t.gallery_glasses_portrait} loading="lazy" />
+          </div>
           {photos.slice(0, 6).map((file) => (
             <div className="travel-photo" key={file}>
               <img src={`/images/travel/${file}`} alt={t.travel_alt} loading="lazy" />

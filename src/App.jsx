@@ -3,7 +3,7 @@ import { LanguageProvider } from './LanguageContext';
 import Header from './components/Header';
 import Hero from './components/Hero';
 import About from './components/About';
-import Writing from './components/Writing';
+import Writing, { AcademicWriting } from './components/Writing';
 import Teaching from './components/Teaching';
 import Illustrations from './components/Illustrations';
 import Quotes from './components/Quotes';
@@ -23,6 +23,7 @@ function App() {
         <Illustrations />
         <Quotes />
         <Travel />
+        <AcademicWriting />
         <Contact />
       </main>
       <Footer />

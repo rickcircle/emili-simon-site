@@ -21,5 +21,12 @@ collections:
         name: tag
         widget: select
         options: [Essay, Fiction, Poetry, Thesis]
+      - label: Website section
+        name: section
+        widget: select
+        required: false
+        options:
+          - { label: Creative writing, value: creative }
+          - { label: Academic work, value: academic }
       - { label: File, name: file, widget: file }
       - { label: Order, name: order, widget: number, default: 1 }
