@@ -150,9 +150,25 @@ img { display: block; max-width: 100%; }
   background: radial-gradient(ellipse at 56% 12%, #a4294930, transparent 49%);
   pointer-events: none;
 }
-@media (prefers-reduced-motion: no-preference) {
-  .hero { --hero-animation: url('/images/hero-gothic-animated.gif'); }
+.hero[data-motion='on'] { --hero-animation: url('/images/hero-gothic-animated.gif?v=2'); }
+.hero-motion-toggle {
+  position: absolute;
+  left: max(1.125rem, calc((100% - 70rem) / 2));
+  bottom: 0.65rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 44px;
+  padding: 0.2rem 0.65rem;
+  border: 1px solid #f3eae04d;
+  border-radius: 1.4rem;
+  background: #10090bd9;
+  color: var(--paper);
+  font-size: 0.82rem;
+  cursor: pointer;
 }
+.hero-motion-toggle:hover { border-color: var(--rose); }
+.hero-motion-toggle span { color: var(--rose); }
 .hero-content { text-align: center; text-shadow: 0 2px 14px #0a0406; }
 .hero-title { font-size: clamp(3.65rem, 10vw, 9rem); line-height: 0.89; letter-spacing: -0.055em; text-wrap: balance; }
 .hero-author {

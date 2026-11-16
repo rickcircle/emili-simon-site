@@ -20,6 +20,8 @@ export const translations = {
     hero_sub: 'Fantasy, horror and romance.',
     hero_btn1: 'Explore my writing',
     hero_btn2: 'Language lessons',
+    hero_pause_motion: 'Pause animation',
+    hero_play_motion: 'Play animation',
 
     about_title: 'Meet Emili',
     about_text1: "Emili Simon is a fantasy, horror, and romantic comedy writer who practiced her way into writing novels through fanfictions and essays. She's endlessly fond of the English language, in love with English, American, Scottish, and Irish culture and literature, and always up for a good linguistics pun. Her favorites are morally grey, misunderstood characters, strange outcasts, and fiercely independent individuals.",
@@ -101,6 +103,8 @@ export const translations = {
     hero_sub: 'Fantasy, horror és romantika.',
     hero_btn1: 'Írásaim',
     hero_btn2: 'Nyelvórák',
+    hero_pause_motion: 'Animáció leállítása',
+    hero_play_motion: 'Animáció indítása',
 
     about_title: 'Ismerd meg Emilit',
     about_text1: 'Simon Emili fantasy, horror és romantikus vígjáték író, aki fanfictionökön és esszéken keresztül gyakorolta be magát a regényírásba. Végtelenül szereti az angol nyelvet, szerelmes az angol, amerikai, skót és ír kultúrába és irodalomba, és mindig nyitott egy jó nyelvi szóviccre. Kedvencei az erkölcsileg szürke, félreértett karakterek, a különc kívülállók és a szenvedélyesen független egyéniségek.',
