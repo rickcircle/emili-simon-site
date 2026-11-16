@@ -1,5 +1,18 @@
 import { useLanguage } from '../LanguageContext';
 
+function QualificationList({ items, degrees = false }) {
+  return (
+    <ul className={degrees ? 'credentials-list degree-list' : 'credentials-list'}>
+      {items.map(({ name, detail }) => (
+        <li key={name}>
+          <strong>{name}</strong>
+          {detail && <span>{detail}</span>}
+        </li>
+      ))}
+    </ul>
+  );
+}
+
 export default function About() {
   const { t } = useLanguage();
 
@@ -14,17 +27,13 @@ export default function About() {
           <a href="#contact" className="btn btn-primary">{t.about_btn}</a>
         </div>
       </div>
-      <div className="container about-credentials">
-        <h3>{t.about_credentials_title}</h3>
-        <ul className="credentials-list">
-          {t.about_credentials.map(({ name, detail }) => (
-            <li key={name}>
-              <strong>{name}</strong>
-              {detail && <span>{detail}</span>}
-            </li>
-          ))}
-        </ul>
-      </div>
+      <section id="credentials" className="container about-credentials" aria-labelledby="credentials-title">
+        <h3 id="credentials-title">{t.about_credentials_title}</h3>
+        <h4>{t.about_degrees_title}</h4>
+        <QualificationList items={t.about_degrees} degrees />
+        <h4>{t.about_other_credentials_title}</h4>
+        <QualificationList items={t.about_credentials} />
+      </section>
     </section>
   );
 }

@@ -2,6 +2,7 @@ export const translations = {
   en: {
     nav_top: 'Home',
     nav_about: 'About',
+    nav_credentials: 'Qualifications',
     nav_travel: 'Photos',
     nav_academic: 'Essays',
     nav_quotes: 'Quotes',
@@ -28,9 +29,13 @@ export const translations = {
     about_text2: "When she isn't studying at university, she's grabbing a backpack and getting on a plane — or working off the cookies and pumpkin spice lattes of a desk-bound week at barre class.",
     about_btn: 'Say Hello',
     about_credentials_title: 'Education and qualifications',
-    about_credentials: [
+    about_degrees_title: 'University degrees',
+    about_other_credentials_title: 'Professional qualifications and language exams',
+    about_degrees: [
       { name: 'BA in German Studies', detail: 'Eötvös Loránd University (ELTE)' },
       { name: 'BA in English Studies', detail: 'Pázmány Péter Catholic University (PPKE)' },
+    ],
+    about_credentials: [
       { name: 'Acting II (OKJ)', detail: 'Thália Tanoda' },
       { name: 'Group fitness instructor' },
       { name: 'IELTS', detail: 'English · C2 level' },
@@ -94,6 +99,7 @@ export const translations = {
   hu: {
     nav_top: 'Kezdőlap',
     nav_about: 'Rólam',
+    nav_credentials: 'Tanulmányok',
     nav_travel: 'Fényképek',
     nav_academic: 'Esszék',
     nav_quotes: 'Idézetek',
@@ -120,9 +126,13 @@ export const translations = {
     about_text2: 'Amikor épp nem az egyetemen tanul, hátizsákot ragad és felszáll egy repülőre — vagy egy asztalhoz kötött hét sütijeit és tökös fűszeres lattéit dolgozza le egy barre órán.',
     about_btn: 'Írj nekem',
     about_credentials_title: 'Tanulmányok és képesítések',
-    about_credentials: [
+    about_degrees_title: 'Egyetemi képzések',
+    about_other_credentials_title: 'Képesítések és nyelvvizsgák',
+    about_degrees: [
       { name: 'Germanisztika BA', detail: 'Eötvös Loránd Tudományegyetem (ELTE)' },
       { name: 'Anglisztika BA', detail: 'Pázmány Péter Katolikus Egyetem (PPKE)' },
+    ],
+    about_credentials: [
       { name: 'Színész II. (OKJ)', detail: 'Thália Tanoda' },
       { name: 'Csoportos fitneszinstruktor' },
       { name: 'IELTS', detail: 'Angol · C2 szint' },

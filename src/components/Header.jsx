@@ -3,6 +3,7 @@ import { useLanguage } from '../LanguageContext';
 
 const navItems = [
   { id: 'about' },
+  { id: 'credentials' },
   { id: 'writing' },
   { id: 'fanfiction', url: 'https://www.wattpad.com/user/thepoppymeldrum' },
   { id: 'teaching' },
@@ -20,7 +21,7 @@ export default function Header() {
   const toggle = useRef(null);
 
   useEffect(() => {
-    const sections = Array.from(document.querySelectorAll('main > section[id]'));
+    const sections = Array.from(document.querySelectorAll('main > section[id], main #credentials'));
     let frame = 0;
 
     function update() {
