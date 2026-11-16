@@ -263,6 +263,27 @@ img { display: block; max-width: 100%; }
 .about-text { max-width: 43rem; }
 .about-text p { margin-top: 1rem; color: var(--light-text); }
 .about-text .btn { margin-top: 1.5rem; }
+.about-credentials { margin-top: clamp(2.5rem, 6vw, 4.5rem); }
+.about-credentials h3 { margin-bottom: 1.1rem; font-size: clamp(1.75rem, 4vw, 2.8rem); line-height: 1.05; }
+.credentials-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 1px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border: 1px solid var(--line);
+  background: var(--line);
+}
+.credentials-list li {
+  display: grid;
+  align-content: start;
+  gap: 0.2rem;
+  padding: 0.9rem 1rem;
+  background: var(--surface);
+}
+.credentials-list strong { font-weight: 700; }
+.credentials-list span { color: var(--light-text); font-size: 0.9rem; }
 .drop-cap::first-letter { font-family: var(--serif); font-size: 2.3rem; line-height: 0.9; color: var(--rose); }
 
 #illustrations, #contact { background: var(--surface); }

@@ -27,6 +27,15 @@ export const translations = {
     about_text1: "Emili Simon is a fantasy, horror, and romantic comedy writer who practiced her way into writing novels through fanfictions and essays. She's endlessly fond of the English language, in love with English, American, Scottish, and Irish culture and literature, and always up for a good linguistics pun. Her favorites are morally grey, misunderstood characters, strange outcasts, and fiercely independent individuals.",
     about_text2: "When she isn't studying at university, she's grabbing a backpack and getting on a plane — or working off the cookies and pumpkin spice lattes of a desk-bound week at barre class.",
     about_btn: 'Say Hello',
+    about_credentials_title: 'Education and qualifications',
+    about_credentials: [
+      { name: 'BA in German Studies', detail: 'Eötvös Loránd University (ELTE)' },
+      { name: 'BA in English Studies', detail: 'Pázmány Péter Catholic University (PPKE)' },
+      { name: 'Acting II (OKJ)', detail: 'Thália Tanoda' },
+      { name: 'Group fitness instructor' },
+      { name: 'IELTS', detail: 'English · C2 level' },
+      { name: 'DELF B2', detail: 'French' },
+    ],
 
     writing_title: 'Creative Writing',
     writing_sub: 'Original stories by Emili Simon.',
@@ -110,6 +119,15 @@ export const translations = {
     about_text1: 'Simon Emili fantasy, horror és romantikus vígjáték író, aki fanfictionökön és esszéken keresztül gyakorolta be magát a regényírásba. Végtelenül szereti az angol nyelvet, szerelmes az angol, amerikai, skót és ír kultúrába és irodalomba, és mindig nyitott egy jó nyelvi szóviccre. Kedvencei az erkölcsileg szürke, félreértett karakterek, a különc kívülállók és a szenvedélyesen független egyéniségek.',
     about_text2: 'Amikor épp nem az egyetemen tanul, hátizsákot ragad és felszáll egy repülőre — vagy egy asztalhoz kötött hét sütijeit és tökös fűszeres lattéit dolgozza le egy barre órán.',
     about_btn: 'Írj nekem',
+    about_credentials_title: 'Tanulmányok és képesítések',
+    about_credentials: [
+      { name: 'Germanisztika BA', detail: 'Eötvös Loránd Tudományegyetem (ELTE)' },
+      { name: 'Anglisztika BA', detail: 'Pázmány Péter Katolikus Egyetem (PPKE)' },
+      { name: 'Színész II. (OKJ)', detail: 'Thália Tanoda' },
+      { name: 'Csoportos fitneszinstruktor' },
+      { name: 'IELTS', detail: 'Angol · C2 szint' },
+      { name: 'DELF B2', detail: 'Francia' },
+    ],
 
     writing_title: 'Saját írásaim',
     writing_sub: 'Eredeti történetek Emili Simontól.',

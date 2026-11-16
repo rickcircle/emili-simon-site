@@ -2,10 +2,10 @@ import { useEffect, useRef, useState } from 'react';
 import { useLanguage } from '../LanguageContext';
 
 const navItems = [
+  { id: 'about' },
   { id: 'writing' },
   { id: 'fanfiction', url: 'https://www.wattpad.com/user/thepoppymeldrum' },
   { id: 'teaching' },
-  { id: 'about' },
   { id: 'travel' },
   { id: 'academic' },
   { id: 'contact' },

@@ -14,6 +14,17 @@ export default function About() {
           <a href="#contact" className="btn btn-primary">{t.about_btn}</a>
         </div>
       </div>
+      <div className="container about-credentials">
+        <h3>{t.about_credentials_title}</h3>
+        <ul className="credentials-list">
+          {t.about_credentials.map(({ name, detail }) => (
+            <li key={name}>
+              <strong>{name}</strong>
+              {detail && <span>{detail}</span>}
+            </li>
+          ))}
+        </ul>
+      </div>
     </section>
   );
 }

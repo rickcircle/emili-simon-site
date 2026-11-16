@@ -17,9 +17,9 @@ function App() {
       <Header />
       <main>
         <Hero />
+        <About />
         <Writing />
         <Teaching />
-        <About />
         <Illustrations />
         <Quotes />
         <Travel />
