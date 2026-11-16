@@ -138,6 +138,7 @@ img { display: block; max-width: 100%; }
   background:
     linear-gradient(0deg, var(--ink), #10090bde 18%, #10090b1f 76%),
     radial-gradient(ellipse at 50% 54%, #170710da 4%, #17071082 31%, transparent 70%),
+    var(--hero-animation, none) center 28% / cover no-repeat,
     url('/images/hero-bg-gothic.jpg') center 28% / cover no-repeat,
     var(--ink);
 }
@@ -149,21 +150,8 @@ img { display: block; max-width: 100%; }
   background: radial-gradient(ellipse at 56% 12%, #a4294930, transparent 49%);
   pointer-events: none;
 }
-.hero::after {
-  content: '';
-  position: absolute;
-  z-index: -1;
-  inset: 12% -18% 0;
-  background:
-    radial-gradient(ellipse 32% 10% at 34% 28%, #e6c3c91c, transparent),
-    radial-gradient(ellipse 39% 13% at 66% 47%, #b56c7f26, transparent),
-    radial-gradient(ellipse 42% 11% at 31% 69%, #c0aca71c, transparent);
-  animation: drift-mist 28s ease-in-out infinite alternate;
-  pointer-events: none;
-}
-@keyframes drift-mist {
-  from { transform: translateX(-8%); }
-  to { transform: translateX(8%); }
+@media (prefers-reduced-motion: no-preference) {
+  .hero { --hero-animation: url('/images/hero-gothic-animated.gif'); }
 }
 .hero-content { text-align: center; text-shadow: 0 2px 14px #0a0406; }
 .hero-title { font-size: clamp(3.65rem, 10vw, 9rem); line-height: 0.89; letter-spacing: -0.055em; text-wrap: balance; }
@@ -380,7 +368,7 @@ body:has(.photo-viewer[open]) { overflow: hidden; }
 }
 
 @media (max-width: 45rem) {
-  .hero { min-height: clamp(29rem, 77svh, 41rem); background-position: center, center, center top; padding-bottom: 3.75rem; }
+  .hero { min-height: clamp(29rem, 77svh, 41rem); background-position: center, center, center top, center top; padding-bottom: 3.75rem; }
   .hero-title { font-size: clamp(3.4rem, 13vw, 5.8rem); }
   .hero-buttons { margin-top: 1.2rem; }
   .teaching-grid, .about-grid, .quote-row { grid-template-columns: minmax(0, 1fr); }
@@ -390,7 +378,6 @@ body:has(.photo-viewer[open]) { overflow: hidden; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .btn, .site-nav a { transition: none; }
-  .hero::after { animation: none; }
 }
 
 .paper-clover {
