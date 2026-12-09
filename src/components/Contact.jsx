@@ -18,7 +18,10 @@ export default function Contact() {
         body: new FormData(form),
         headers: { Accept: 'application/json' },
       });
-      if (res.ok) setSent(true);
+      if (res.ok) {
+        setSent(true);
+        window.dispatchEvent(new CustomEvent('emili:analytics', { detail: { label: 'contact_form_success' } }));
+      }
     } finally {
       setSending(false);
     }
