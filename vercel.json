@@ -1,17 +1,8 @@
 {
-  "functions": {
-    "api/analytics-digest.js": {
-      "maxDuration": 60
-    }
-  },
-  "crons": [
+  "rewrites": [
     {
-      "path": "/api/analytics-digest",
-      "schedule": "0 11 * * *"
-    },
-    {
-      "path": "/api/analytics-digest",
-      "schedule": "0 17 * * *"
+      "source": "/api/track",
+      "destination": "https://richardkormendi.com/api/emili-track"
     }
   ]
 }
